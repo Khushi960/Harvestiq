@@ -1,4 +1,4 @@
-duckdb
-polars
-pandera
-pyarrow
+duckdb==2.0.1
+pandera==0.36.0
+polars==2.2.0
+pyarrow==26.0.1
